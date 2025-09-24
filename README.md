@@ -190,3 +190,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - XAMPP for local development environment
 
 ⭐ If you found this project helpful, please give it a star!
+"# flask-registration-app" 
